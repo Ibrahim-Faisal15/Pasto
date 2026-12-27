@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="src-tauri/icons/128x128@2x.png" alt="Pasto icon" width="96" />
+<img src="https://github.com/user-attachments/assets/5c032610-0f25-4e0c-8be7-59eaae43fd32" alt="Pasto icon" width="96" />
+
+
 
 # Pasto
 
